@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ananya Jha</title>
+  <meta name="description" content="Ananya Jha: about, accomplishments and links.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero" id="top">
+    <div class="handle" data-field="handle"></div>
+    <a class="jump" href="#news">latest news ↘</a>
+
+    <button class="name" aria-expanded="false" aria-controls="burst">
+      <strong data-line="0"></strong>
+      <strong data-line="1"></strong>
+      <span class="hint" data-field="tagline"></span>
+    </button>
+
+    <nav id="burst" aria-label="Find me online" inert></nav>
+
+    <a class="scroll" href="#about">about me <span>↓</span></a>
+  </section>
+
+  <main>
+    <section class="block reveal" id="about">
+      <h2>About <mark>me.</mark></h2>
+      <div class="bio" id="bio"></div>
+    </section>
+
+    <section class="block reveal" id="news">
+      <h2>Accomplishments.</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> Ananya Jha</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
